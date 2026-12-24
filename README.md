@@ -27,4 +27,4 @@ npm run build
 npm run preview
 ```
 
-GitHub Pages uses the Vite `base` path `/cs-degree-plan/` only during the Actions build.
+GitHub Pages serves the built files in `docs/` at `/cs-degree-plan/`.
